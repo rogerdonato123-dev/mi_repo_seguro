@@ -1,3 +1,4 @@
 1. Transformación de nombre con Mayuscula
 2. Reemplazar valores nulosdel atributo nacionalidad in ('Peruano')
 3. Tercera tarea
+4. Cuarta tarea
